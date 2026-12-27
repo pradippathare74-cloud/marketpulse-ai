@@ -1,0 +1,10 @@
+{
+  "name": "MarketPulse AI",
+  "short_name": "MarketPulse",
+  "description": "Market intelligence for Indian equities and crypto assets",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080d17",
+  "theme_color": "#080d17",
+  "icons": []
+}
